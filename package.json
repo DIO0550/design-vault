@@ -19,7 +19,7 @@
     "visual:compare": "node .github/scripts/visual-regression.mjs compare"
   },
   "devDependencies": {
-    "@google/design.md": "0.4.0",
+    "@google/design.md": "0.5.0",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
